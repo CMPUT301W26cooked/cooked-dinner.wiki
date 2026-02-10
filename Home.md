@@ -12,6 +12,7 @@ This wiki is for **how we organize**, **where deliverables live**, and **the exa
        - ALSO claim them on the board 
           - move from US Not Claimed to US Claimed 
           - message the discord too if you don't mind. 
+       - Assign yourself to the US Claimed Item by clicking on the item -> Look under Assignee on the R -> click Assign Yourself
    - Each user story issue must include: **title, description, acceptance criteria, story points, risk**.
    - Check/ move your issue in the GitHub Projects board
 
@@ -102,7 +103,7 @@ Our Status columns (left → right) are:
    - Purpose: Really basic list of all user stories not yet converted into full issues. We use this to track if an US is claimed by someone or not. 
    - Contents: tracker issues that are **title-only** (ex: `US 01.01.01`).
 
-2. **US Claimed** (DRAG 'US Not Claimed' HERE WHEN YOU'VE CLAIMED IT)
+2. **US Claimed** (DRAG 'US Not Claimed' HERE WHEN YOU'VE CLAIMED IT AND ASSIGN YOURSELF)
    - Purpose: someone has claimed responsibility for converting that story into a full issue.
    - Contents: the same tracker issues while a teammate is writing the full issue.
 
@@ -139,6 +140,7 @@ This is our method to ensure we do not miss any user stories.
 ### Claiming
 When you take on a US (user story) you are taking responsibility to write the full issue. Please:
 - Move the tracker issue to **US Claimed**
+- Assign yourself ( Click Issue under US claimed -> Under Assignee (R Side) -> Click Assign Yourself)
 - Write the full issue using the **User Story** issue template (create issue choose User Story template)
 - Put the full issue in **Backlog**
 
