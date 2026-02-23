@@ -413,6 +413,7 @@ Markdown template:
 - ...
 ```
 ---
+# 6. CRC CARDS
 ## 1. Entrant
 
 | Responsibilities | Collaborators |
@@ -771,7 +772,7 @@ Markdown template:
 | Add/retrieve/remove topics | |
 | Store and retrieve notification log metadata (US 03.08.01) | |
 | Return all stored events for browsing (US 03.04.01) | |
-# 6. CRC CARDS
+
 ---
 
 # 7. Repo Setup Files (Issue Templates)
