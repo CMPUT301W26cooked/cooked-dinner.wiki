@@ -59,8 +59,6 @@
 
 ## 5. Registration Period Checker
 
-> *Client-side utility* — runs when the organizer opens their event dashboard; not a background service.
-
 | Responsibilities | Collaborators |
 |---|---|
 | Check if the registration period for an event has elapsed | Registration Period |
