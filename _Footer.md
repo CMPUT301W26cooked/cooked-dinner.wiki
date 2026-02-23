@@ -1,4 +1,4 @@
-# 6. CRC CARDS
+
 ## 1. Entrant
 
 | Responsibilities | Collaborators |
