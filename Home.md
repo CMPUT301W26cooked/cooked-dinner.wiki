@@ -364,7 +364,7 @@ MM-DD
 
 ---
 
-# 5. CRC Cards
+# 5. CRC Cards - deliverable
 
 ## 5.1 What CRC Cards Are
 CRC stands for:
