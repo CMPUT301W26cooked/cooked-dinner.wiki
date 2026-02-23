@@ -413,7 +413,7 @@ Markdown template:
 - ...
 ```
 ---
-# 6. CRC CARDS
+# 6. CRC CARDS - deliverable
 ## 1. Entrant
 
 | Responsibilities | Collaborators |
