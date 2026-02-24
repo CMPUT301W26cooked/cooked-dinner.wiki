@@ -8,6 +8,9 @@ The following user stories do not have mockups as they are considered implicit:
  - US 02.07.01
  - US 02.07.02
  - US 02.07.03
+
+#We are having formatting issues PLEASE DOWNLOAD EACH STORYBOARD PNG TO VIEW IR PROPERLY
+
 <img width="3867" height="1144" alt="01 01 02 (1)" src="https://github.com/user-attachments/assets/51ece8dd-75b2-42c6-b4f7-caefd199e69b" />
 <img width="3059" height="1213" alt="01 01 03" src="https://github.com/user-attachments/assets/8c95d5ac-595c-46bb-bb94-4791e8056237" />
 <img width="8404" height="1190" alt="01 01 04" src="https://github.com/user-attachments/assets/ff9b97c7-4f3e-4233-a398-476196bc0821" />
