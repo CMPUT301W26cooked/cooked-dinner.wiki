@@ -1,18 +1,30 @@
 # Here are the Figma UI Mockups Completed in Project Part 2
 
-
+Admin Event Page
 <img width="390" height="844" alt="admin_events_page" src="https://github.com/user-attachments/assets/6254d7d9-2d25-4a50-a6b0-15067f8b3fc3" />
+Bad Data Profile Entrant
 <img width="390" height="844" alt="bad_data_profile_entrant" src="https://github.com/user-attachments/assets/feda248c-0121-43af-94d1-fbbe7de2975f" />
+Create Custom Notification Organization
 <img width="390" height="844" alt="create_custom_notif_org" src="https://github.com/user-attachments/assets/0fed2ec3-6d45-44bd-aafd-ddddf128ae39" />
+Create Event Organization
 <img width="390" height="844" alt="create_event_org" src="https://github.com/user-attachments/assets/9490743f-c0e4-441e-bc75-94b9886832b3" />
+Detail Notification Entrant
 <img width="390" height="844" alt="detail_notification_entrant" src="https://github.com/user-attachments/assets/e51a35c0-bd81-4fd5-8b75-72ac39445fa2" />
+Detail View Event Organization
 <img width="390" height="844" alt="detail_view_event_org" src="https://github.com/user-attachments/assets/879fdb09-64e5-4f4d-9afb-069c8afb4015" />
+Edit Event Organization
 <img width="390" height="844" alt="edit_event_org" src="https://github.com/user-attachments/assets/dc71207f-c164-4ad7-9df6-95d6a8671bbc" />
+Empty Create Profile Entrant
 <img width="390" height="844" alt="empty_create_profile_entrant" src="https://github.com/user-attachments/assets/973ad986-eb90-4888-8211-c75138f6255f" />
+Images Admin
 <img width="390" height="844" alt="images_admin" src="https://github.com/user-attachments/assets/f4fac483-0e18-458c-897c-9693c810a1a2" />
+Join Event Detail
 <img width="390" height="844" alt="Join_Event_Detail" src="https://github.com/user-attachments/assets/6be06df8-07a7-4c96-835e-6fb161c34cc8" />
+No Profile Ask Create Entrant
 <img width="390" height="844" alt="no_profile_ask_create_entrant" src="https://github.com/user-attachments/assets/e1f9aa4e-f4fc-4d89-a114-5e5b881f0746" />
+Notification Page Organization
 <img width="390" height="844" alt="Notifications_page_org" src="https://github.com/user-attachments/assets/ce5e2ea8-e3db-40fb-b392-d269da5cb813" />
+Notification Tab Admin
 <img width="390" height="844" alt="notifications_tab_admin" src="https://github.com/user-attachments/assets/36a81896-a313-46b0-9c9e-c4ca5b78bea1" />
 <img width="390" height="844" alt="notifications_tab_entrant" src="https://github.com/user-attachments/assets/58cc643b-c121-41f0-8903-790f722da13f" />
 <img width="390" height="844" alt="notifications_tab_org" src="https://github.com/user-attachments/assets/726b0da4-54ef-4926-8b27-113ea0e5c84e" />
