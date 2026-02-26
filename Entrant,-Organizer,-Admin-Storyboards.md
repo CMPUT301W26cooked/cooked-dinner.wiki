@@ -11,5 +11,6 @@ The following user stories do not have mockups as they are considered implicit:
 
 
 <img width="1653" height="746" alt="Admin_Story_Board" src="https://github.com/user-attachments/assets/89db4276-c4e6-4541-b79d-8479054c0f23" />
-<img width="2396" height="1259" alt="Organizer_Story_Board" src="https://github.com/user-attachments/assets/f5a8156a-a206-4327-acc8-9b9b2c514e27" />
+<img width="1198" height="630" alt="Organizer StoryBoard" src="https://github.com/user-attachments/assets/179b2588-5e98-4215-bc27-ee0c07ce8ea2" />
+
 
