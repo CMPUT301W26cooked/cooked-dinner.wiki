@@ -1,0 +1,1 @@
+This is the place where we will post the weekly meeting notes. Don't forget to add the date!
