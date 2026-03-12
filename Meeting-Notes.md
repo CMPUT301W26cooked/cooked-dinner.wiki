@@ -1,5 +1,24 @@
 This is the place where we will post the weekly meeting notes. Don't forget to add the date!
 
+General format should be: what we did, what we will do OR what the plan is and what has been done...
+
+## 03/11/2026
+- Deliverables for Friday P3 deadlines and next Wednesday:
+  - need UML class diagram but don't spend much time because they are not marked heavily 
+  - Code must be to 40% or above completion
+  - Code quality (checks so app dosen't crash)
+  - Good coding contributions from everyone
+  - No committing to the main branch
+  - have tests (they don't need to be very granual though)
+  - Have documentation for both front end (html) html and back end (javaDocs)
+- We discussed group progress and came to the conclusion we have made good progress and are on track to meet 40% or more by Friday
+
+## 03/04/2026
+- This week we showed the TA each of our initial contributions and showed Firebase running
+- We talked about re-evaluating what delivarables will be for P3 halfway rather than P4 because we had too many for halfway at this point
+- We talked about communication strategies to eliminate any communication issues in the group
+- We created a plan for everyone to claim user stories on the Project board and then do PR's to finish their work before the deadline
+
 ## 02/25/2026
 - There were a few pieces of feedback given about project Part 2 
   - Connect UI Storyboards with arrows to create a large storyboard
