@@ -24,6 +24,8 @@ The system supports entrants, organizers, and administrators withrole-specific f
 
 - Product Backlog can be found under projects: https://github.com/orgs/CMPUT301W26cooked/projects/2
 
+### Project Part 3
+
 ## Use
 
 Currently, this Wiki contains the CRC cards, mockups and storyboards.
