@@ -414,7 +414,7 @@
 | Keep a single list of entrants with a status per entrant (waitlisted, invited, enrolled, cancelled) | Entrant |
 | Add an entrant with status "waitlisted" | Event |
 | Remove an entrant from the list | GeolocationVerifier |
-| Update an entrant's status (e.g., waitlisted → invited → enrolled or cancelled) | |
+| Update an entrant's status | |
 | Store the geolocation of each entrant at time of joining | |
 | Enforce optional max entrant limit for waitlisted entrants | |
 | Return count of entrants by status | |
@@ -426,8 +426,8 @@
 
 | Responsibilities | Collaborators |
 |---|---|
-| Keep a keyword or category label for an event (e.g., "swimming", "dance", "piano") | — |
-| Optionally keep a category grouping (e.g., category: "Sports", label: "swimming") | |
+| Keep a keyword or category label for an event  | — |
+| Optionally keep a category grouping  | |
 
 ---
 
