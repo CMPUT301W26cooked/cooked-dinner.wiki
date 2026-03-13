@@ -25,8 +25,26 @@ The system supports entrants, organizers, and administrators withrole-specific f
 - Product Backlog can be found under projects: https://github.com/orgs/CMPUT301W26cooked/projects/2
 
 ### Project Part 3
-- https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/UML
-- UML : ![cooked-uml-p3](https://github.com/user-attachments/assets/e0d0cdfd-ef11-46c8-969b-7566f48e260a)
+ 1. Addressing Feedback
+
+ 2. Code Base of Prototype
+
+ 3. Code Documentation
+
+ 4. Test Cases: 
+[Link to Test Cases Folder in Respository](https://github.com/CMPUT301W26cooked/cooked-dinner/tree/main/src/app/src/androidTest/java/com/eventwise)
+ 5. Object-Oriented Design
+
+ [Link to UML in Repository](https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/UML)
+
+UML Diagram : ![cooked-uml-p3](https://github.com/user-attachments/assets/e0d0cdfd-ef11-46c8-969b-7566f48e260a)
+
+ 6. Product Backlog
+ 7. User Interface Mockups and Storyboard Sequences
+ 8. Sprint Planning and Reviews
+ 9. Demonstration
+ 10. Tool use
+
 
 
 ## Use
