@@ -26,6 +26,9 @@ The system supports entrants, organizers, and administrators withrole-specific f
 
 ### Project Part 3
 
+- UML : ![cooked-uml-p3](https://github.com/user-attachments/assets/e0d0cdfd-ef11-46c8-969b-7566f48e260a)
+
+
 ## Use
 
 Currently, this Wiki contains the CRC cards, mockups and storyboards.
