@@ -361,6 +361,7 @@
 # CRC Cards For Project Part 3
 
 
+
 ## 1. Entrant
 
 | Responsibilities | Collaborators |
@@ -414,7 +415,7 @@
 | Keep a single list of entrants with a status per entrant (waitlisted, invited, enrolled, cancelled) | Entrant |
 | Add an entrant with status "waitlisted" | Event |
 | Remove an entrant from the list | GeolocationVerifier |
-| Update an entrant's status | |
+| Update an entrant's status (e.g., waitlisted → invited → enrolled or cancelled) | |
 | Store the geolocation of each entrant at time of joining | |
 | Enforce optional max entrant limit for waitlisted entrants | |
 | Return count of entrants by status | |
@@ -426,8 +427,8 @@
 
 | Responsibilities | Collaborators |
 |---|---|
-| Keep a keyword or category label for an event  | — |
-| Optionally keep a category grouping  | |
+| Keep a keyword or category label for an event (e.g., "swimming", "dance", "piano") | — |
+| Optionally keep a category grouping (e.g., category: "Sports", label: "swimming") | |
 
 ---
 
@@ -548,8 +549,8 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Store event info for the invitation | Event |
-| Allow entrant to accept the invitation (update status to "enrolled") | Entrant |
-| Allow entrant to decline the invitation (update status to "cancelled") | EntrantStatusList |
+| Allow entrant to accept the invitation → update status to "enrolled" | Entrant |
+| Allow entrant to decline the invitation → update status to "cancelled" | EntrantStatusList |
 | Signal LotteryDrawer that entrant declined (trigger re-draw) | LotteryDrawer |
 
 ---
@@ -566,8 +567,7 @@
 
 | Responsibilities | Collaborators |
 |---|---|
-| Generate a unique promotional QR code for an event | Event |
-| | QRCode |
+| Generate a unique promotional QR code for an event | Event, QRCode |
 
 ---
 
@@ -584,8 +584,7 @@
 
 | Responsibilities | Collaborators |
 |---|---|
-| Export the final list of enrolled entrants to CSV format | EntrantStatusList |
-| | Event |
+| Export the final list of enrolled entrants to CSV format | EntrantStatusList, Event |
 
 ---
 
@@ -646,3 +645,4 @@
 | Add/retrieve/remove tags | |
 | Store and retrieve notification log metadata | |
 | Return all stored events for browsing | |
+
