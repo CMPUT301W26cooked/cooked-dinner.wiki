@@ -415,11 +415,11 @@
 | Keep a single list of entrants with a status per entrant (waitlisted, invited, enrolled, cancelled) | Entrant |
 | Add an entrant with status "waitlisted" | Event |
 | Remove an entrant from the list | GeolocationVerifier |
-| Update an entrant's status (e.g., waitlisted → invited → enrolled or cancelled) | |
+| Update an entrant's status  | |
 | Store the geolocation of each entrant at time of joining | |
 | Enforce optional max entrant limit for waitlisted entrants | |
 | Return count of entrants by status | |
-| Return entrants filtered by status (e.g., all invited, all enrolled, all cancelled) | |
+| Return entrants filtered by status  | |
 
 ---
 
@@ -427,8 +427,8 @@
 
 | Responsibilities | Collaborators |
 |---|---|
-| Keep a keyword or category label for an event (e.g., "swimming", "dance", "piano") | — |
-| Optionally keep a category grouping (e.g., category: "Sports", label: "swimming") | |
+| Keep a keyword or category label for an event  | — |
+| Optional keep a category grouping  | |
 
 ---
 
@@ -485,7 +485,7 @@
 | Set or edit the event poster image | |
 | Set the max number of winners to sample | |
 | Set optional max entrants on waiting list | |
-| Send event info to QRCodeGenerator to create promotional QR code | |
+| Send event info to QRCodeGenerator to create promo QR code | |
 | Send event to DatabaseManager for persistence | |
 
 ---
@@ -549,8 +549,8 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Store event info for the invitation | Event |
-| Allow entrant to accept the invitation → update status to "enrolled" | Entrant |
-| Allow entrant to decline the invitation → update status to "cancelled" | EntrantStatusList |
+| Allow entrant to accept the invitation ("enrolled") | Entrant |
+| Allow entrant to decline the invitation ("cancelled") | EntrantStatusList |
 | Signal LotteryDrawer that entrant declined (trigger re-draw) | LotteryDrawer |
 
 ---
@@ -627,9 +627,9 @@
 
 | Responsibilities | Collaborators |
 |---|---|
-| Check if the entrant's device location is within acceptable range for the event | Event |
+| Check if the entrant device location is within acceptable range for the event | Event |
 | Verify geolocation before allowing an entrant to join the waiting list | EntrantStatusList |
-| Reject join attempts that do not meet the geolocation requirement | Entrant |
+| Reject join attempts that don't meet the geolocation requirement | Entrant |
 
 ---
 
