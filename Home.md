@@ -26,13 +26,17 @@ The system supports entrants, organizers, and administrators withrole-specific f
 
 ### Project Part 3
  1. Addressing Feedback
+- Updated CRC Cards [Link](https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/CRC-Cards#crc-cards-for-project-part-3)
+- Missing US 01.04.01 [Link](https://github.com/orgs/CMPUT301W26cooked/projects/2/views/1?filterQuery=01.04&pane=issue&itemId=156391031&issue=CMPUT301W26cooked%7Ccooked-dinner%7C15)
+
 
  2. Code Base of Prototype
 
- 3. Code Documentation
+ 3. Code Documentation: See Java Docs in Codebase
 
  4. Test Cases: 
-[Link to Test Cases Folder in Respository](https://github.com/CMPUT301W26cooked/cooked-dinner/tree/main/src/app/src/androidTest/java/com/eventwise)
+- [Link to Test Cases Folder in Respository](https://github.com/CMPUT301W26cooked/cooked-dinner/tree/main/src/app/src/androidTest/java/com/eventwise)
+- [Link to Github Actions](https://github.com/CMPUT301W26cooked/cooked-dinner/actions)
  5. Object-Oriented Design
 
  [Link to UML in Repository](https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/UML)
@@ -40,10 +44,17 @@ The system supports entrants, organizers, and administrators withrole-specific f
 UML Diagram : ![cooked-uml-p3](https://github.com/user-attachments/assets/e0d0cdfd-ef11-46c8-969b-7566f48e260a)
 
  6. Product Backlog
- 7. User Interface Mockups and Storyboard Sequences
+ [Link to Github Project Tab](https://github.com/orgs/CMPUT301W26cooked/projects/2)
+ 7. User Interface Mockups and Storyboard Sequences:
+- [Link to Mockups](https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/Figma-UI-Mockups)
+- [Link to Storyboards](https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/Figma-UI-Storyboards) 
+
  8. Sprint Planning and Reviews
+ [Link to Meeting Minutes](https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/Meeting-Notes)
+
  9. Demonstration
- 10. Tool use
+ 10. Tool use: 
+ [Link to Github Project Tab](https://github.com/orgs/CMPUT301W26cooked/projects/2)
 
 
 
