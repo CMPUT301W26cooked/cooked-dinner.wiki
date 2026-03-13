@@ -28,8 +28,6 @@ The system supports entrants, organizers, and administrators withrole-specific f
 
 Currently, this Wiki contains the CRC cards, mockups and storyboards.
 
-### Project Part 3
-
  
 This wiki is for General Information About Project Part 2. Please refer to the other pages for deliverables.
 
