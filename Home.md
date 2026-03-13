@@ -25,7 +25,7 @@ The system supports entrants, organizers, and administrators withrole-specific f
 - Product Backlog can be found under projects: https://github.com/orgs/CMPUT301W26cooked/projects/2
 
 ### Project Part 3
-
+- https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/UML
 - UML : ![cooked-uml-p3](https://github.com/user-attachments/assets/e0d0cdfd-ef11-46c8-969b-7566f48e260a)
 
 
