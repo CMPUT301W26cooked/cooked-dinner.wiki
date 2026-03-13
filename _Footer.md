@@ -548,8 +548,8 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Store event info for the invitation | Event |
-| Allow entrant to accept the invitation → update status to "enrolled" | Entrant |
-| Allow entrant to decline the invitation → update status to "cancelled" | EntrantStatusList |
+| Allow entrant to accept the invitation (update status to "enrolled") | Entrant |
+| Allow entrant to decline the invitation (update status to "cancelled") | EntrantStatusList |
 | Signal LotteryDrawer that entrant declined (trigger re-draw) | LotteryDrawer |
 
 ---
