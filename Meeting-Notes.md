@@ -2,6 +2,20 @@ This is the place where we will post the weekly meeting notes. Don't forget to a
 
 General format should be: what we did, what we will do OR what the plan is and what has been done...
 
+## 03/25/2026
+- Everyone showed what they were working on. Everyone had progress and had been working on things.
+- We need to create the US in backlog for all new US
+- We need to consider whether we are doing a bonus point
+- We must move geolocation US out of done as the toggle US includes the geolocation feature
+
+## 03/18/2026 DEMO P3
+- Demo was successful and all submitted finished User Stories were displayed however demo style had critiques
+  - She wants more of a story style demo next time
+  - It speciofically should not be disjointed checklist style
+  - Role playing was suggested for P4
+- Becca emailed her a copy of a document also uploaded to the wiki listing all complete US in table form 
+- Hareeme asked to see some progress / work from everyone for next meeting
+
 ## 03/11/2026
 - Deliverables for Friday P3 deadlines and next Wednesday:
   - need UML class diagram but don't spend much time because they are not marked heavily 
