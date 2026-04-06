@@ -56,6 +56,9 @@ UML Diagram : ![cooked-uml-p3](https://github.com/user-attachments/assets/e0d0cd
  10. Tool use: 
  [Link to Github Project Tab](https://github.com/orgs/CMPUT301W26cooked/projects/2)
 
+### Project Part 4
+ 1. Addressing Feedback
+- Updated UML Diagram [Link](https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/UML#uml-diagram-v2)
 
 
 ## Use
