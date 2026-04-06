@@ -2,6 +2,22 @@ This is the place where we will post the weekly meeting notes. Don't forget to a
 
 General format should be: what we did, what we will do OR what the plan is and what has been done...
 
+## 04/01/2026
+- We we're asked to make meeting minutes more specific to the person and focus more on what each induvidual person was asked to do and showed.
+- Pablo Osorio was asigned to complete event filter and a few other minor features completed and showed us the finished filter during the meeting
+- Luke Forster was assigned to complete Geolocation and a few other minor features and completed and showing this to the team during the meeting
+- Becca Irving was assigned to complete private events and address a number of bugs and completed this and showed the teram during the meeting
+- Rana Thind was assigned to poster and UI updates and ended up dropping the class
+- Hao Tian and Yue Gao were assigned together to work on the QR code and showed work towards this
+- We were informed about the presentation time limit and expectations
+- We must re-do the UML and complete addressing feedback
+
+## 03/25/2026
+- Everyone showed what they were working on. Everyone had progress and had been working on things.
+- We need to create the US in backlog for all new US
+- We need to consider whether we are doing a bonus point
+- We must move geolocation US out of done as the toggle US includes the geolocation feature
+
 ## 03/25/2026
 - Everyone showed what they were working on. Everyone had progress and had been working on things.
 - We need to create the US in backlog for all new US
