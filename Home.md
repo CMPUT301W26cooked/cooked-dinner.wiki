@@ -59,6 +59,27 @@ UML Diagram : ![cooked-uml-p3](https://github.com/user-attachments/assets/e0d0cd
 ### Project Part 4
  1. Addressing Feedback
 - Updated UML Diagram [Link](https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/UML#uml-diagram-v2)
+ 2. Code Base of Prototype: See files in Repository
+ 3. Code Documentation: See files in Repository (could not generate Javadocs)
+ 4. Test Cases: 
+- [Link to Test Cases Folder in Respository](https://github.com/CMPUT301W26cooked/cooked-dinner/tree/main/src/app/src/androidTest/java/com/eventwise)
+- [Link to UI Test Cases Folder in Respository](https://github.com/CMPUT301W26cooked/cooked-dinner/tree/main/src/app/src/test/java/com/eventwise)
+- [Link to Github Actions](https://github.com/CMPUT301W26cooked/cooked-dinner/actions)
+ 5. Object-Oriented Design
+- [Link to UML in Repository](https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/UML)
+ 6. Product Backlog
+- [Link to Github Project](https://github.com/orgs/CMPUT301W26cooked/projects/2/views/1)
+ 7. User Interface Mockups and Storyboards
+- [Link to Mockups](https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/Figma-UI-Mockups)
+- [Link to Storyboards](https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/Figma-UI-Storyboards) 
+
+ 8. Sprint Planning and Reviews
+- [Link to Meeting Minutes](https://github.com/CMPUT301W26cooked/cooked-dinner/wiki/Meeting-Notes)
+ 9. Demonstration
+ 10. Tool Use
+
+
+
 
 
 ## Use
